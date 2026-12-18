@@ -5,7 +5,7 @@
     "name": "Project Timesheet Holidays Begin/End",
     "summary": "Start the timesheets generated from time off with the working "
     "hours of the employee",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.0.1001",
     "license": "AGPL-3",
     "category": "Human Resources",
     "author": "glueckkanja AG, Odoo Community Association (OCA)",
